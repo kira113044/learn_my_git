@@ -1,1 +1,2 @@
-how to use git.
+now readme has changed.
+it is a test.
